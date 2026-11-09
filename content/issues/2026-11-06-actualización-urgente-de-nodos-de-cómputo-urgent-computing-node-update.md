@@ -2,10 +2,10 @@
 section: issue
 title: Actualización urgente de nodos de cómputo / Urgent computing node update
 date: 2026-11-09T07:30:15.187Z
-resolved: false
+resolved: true
 draft: false
 informational: false
-pin: true
+pin: false
 resolvedWhen: 2026-11-08T17:50:15.192Z
 affected:
   - Batch System
