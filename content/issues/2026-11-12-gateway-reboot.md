@@ -2,9 +2,9 @@
 section: issue
 title: Gateway reboot
 date: 2026-11-16T08:00:49.946Z
-resolved: false
+resolved: true
 draft: false
-informational: true
+informational: false
 pin: false
 resolvedWhen: 2026-11-12T09:42:49.951Z
 affected:
